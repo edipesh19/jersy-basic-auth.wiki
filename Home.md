@@ -34,9 +34,15 @@ Go to the root path "simple-restapi" where pom file is present. run the followin
 Run postman import the collection "[Collection](https://github.com/edipesh19/jersy-basic-auth/blob/master/Basic_Auth.postman_collection.json)" present in the project root folder and Run the APIs Otherwise follow the manual steps as below Do a get call with http://localhost:8080/simple-restapi/restapi/myresource URL no need of Authorization header because it is not secured. Do a get call to http://localhost:8080/simple-restapi/restapi/secured/user with Authorization header as Basic Auth and username is admin password is password
 
 # Test using Curl
-Below is not secured hence no need to pass any header curl -X GET -i http://localhost:8080/simple-restapi/restapi/myresource You will get the response as "Got it!"
+Below is secured hence no need to pass any header 
+* `curl -X GET -i http://localhost:8080/simple-restapi/restapi/myresource` 
+You will get the response as **Got it!**
 
-Below resource is secured with Basic Authentication hence you have to pass the Authorization header as shown below. curl -X GET -i http://localhost:8080/simple-restapi/restapi/secured/user curl -X GET -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' -i http://localhost:8080/simple-restapi/restapi/secured/user
+Below resource is secured with Basic Authentication hence you have to pass the Authorization header as shown below.
+
+* `curl -X GET -i http://localhost:8080/simple-restapi/restapi/secured/user `
+* `curl -X GET -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' -i http://localhost:8080/simple-restapi/restapi/secured/user`
+
 
 # Branch details
 `master `branch is current developement branch. `auth/basic` branch support sample implementation of Basic Authentication.
