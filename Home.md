@@ -37,3 +37,6 @@ Run postman import the collection "[Collection](https://github.com/edipesh19/jer
 Below is not secured hence no need to pass any header curl -X GET -i http://localhost:8080/simple-restapi/restapi/myresource You will get the response as "Got it!"
 
 Below resource is secured with Basic Authentication hence you have to pass the Authorization header as shown below. curl -X GET -i http://localhost:8080/simple-restapi/restapi/secured/user curl -X GET -H 'Authorization: Basic YWRtaW46cGFzc3dvcmQ=' -i http://localhost:8080/simple-restapi/restapi/secured/user
+
+# Branch details
+`master `branch is current developement branch. `auth/basic` branch support sample implementation of Basic Authentication.
